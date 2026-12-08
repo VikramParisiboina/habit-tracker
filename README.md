@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HabitFlow — Habit Tracker
 
 A responsive React habit tracker with daily completion, filters, progress tracking, and browser `localStorage` persistence.
@@ -36,3 +37,7 @@ npm run preview
 
 ## GitHub
 After testing locally, create a GitHub repository and push this folder. Do not upload `node_modules` or `dist`; they are excluded by `.gitignore`.
+=======
+# habit-tracker
+A responsive Habit Tracker web application built using React.js that allows users to manage daily habits, track completion progress, filter habits, and save data using browser localStorage.  Copy description
+>>>>>>> 98230e679f096a28d7de1c009cda08e0b098304d
